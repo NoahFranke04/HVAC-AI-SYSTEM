@@ -4,7 +4,7 @@
 ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
 
-**Live Demo:** [Insert Vercel Link Here] | **API Hosted on:** [Insert Render Link Here]
+**Live Demo:** hvacaisystem-h6jq8fr6i-noahfranke04s-projects.vercel.app | **API Hosted on:** https://hvac-ai-system.onrender.com
 
 ## 📌 Project Overview
 A production-ready full-stack application that leverages Machine Learning to predict the optimal HVAC settings for a building based on real-time environmental factors. The system minimizes energy consumption while maximizing occupant comfort.
